@@ -159,3 +159,23 @@ span.highlight {
 .paper-item-img img{
   width: 100%; height: auto; max-width: 100%; 
 }
+
+.job-market {
+  margin: 4px 20px 24px;
+  padding: 12px 16px;
+  border-left: 3px solid #1772d0;
+  border-radius: 0 6px 6px 0;
+  background-color: #f0f6fd;
+  color: #26364a;
+  line-height: 1.8;
+}
+
+.job-market strong {
+  color: #155da8;
+}
+
+.job-market a {
+  display: inline-block;
+  margin-left: 6px;
+  font-weight: 700;
+}
