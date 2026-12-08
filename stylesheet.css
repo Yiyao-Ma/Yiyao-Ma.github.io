@@ -185,43 +185,99 @@ h3 {
 }
 
 .background {
-  padding:30px 32px;
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:45px;
-  font-size:14px
+  padding: 30px 32px;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 42px;
+  font-size: 14px;
 }
 
 .background p {
-  margin-bottom:5px
-}
-
-.education {
-  margin-bottom:20px
+  margin-bottom: 4px;
 }
 
 .muted {
-  color:var(--muted);
-  font-size:13px
+  color: var(--muted);
+  font-size: 13px;
 }
 
-.background h2:not(:first-child) {
-  margin-top:26px
+/* Two simple columns; institution marks provide the color. */
+.background-column {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
 }
 
-.background .spaced {
-  margin-top:26px
+.background h2 {
+  color: #634461;
+  font-size: 17px;
+  margin-bottom: 16px;
 }
 
-.background ul {
-  padding-left:18px;
-  margin:10px 0 0;
-  font-size:13px;
-  color:#505965
+.institution-row {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  align-items: start;
+  gap: 14px;
+  margin-bottom: 18px;
 }
 
-.background li {
-  margin:6px 0
+.institution-row:last-child {
+  margin-bottom: 0;
+}
+
+.institution-logo {
+  display: block;
+  width: 44px;
+  height: 48px;
+  object-fit: contain;
+  margin-top: 2px;
+}
+
+.institution-row h3 {
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 3px;
+}
+
+.institution-row p {
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.background-aside {
+  border-left: 1px solid #eee9ef;
+  padding-left: 30px;
+}
+
+.service-venues {
+  line-height: 1.9;
+}
+
+.reviewer-award {
+  color: #8b2332;
+  font-weight: 600;
+}
+
+.teaching-courses {
+  padding-left: 17px;
+  margin: 8px 0 0;
+  font-size: 13px;
+  line-height: 1.8;
+  color: #505965;
+}
+
+.teaching-courses li {
+  margin: 3px 0;
+}
+
+@media (max-width: 760px) {
+  .background-aside {
+    border-left: 0;
+    border-top: 1px solid #eee9ef;
+    padding-left: 0;
+    padding-top: 24px;
+  }
 }
 
 .publications {

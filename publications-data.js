@@ -210,7 +210,7 @@ const PUBLICATIONS = [
     "venue": "Conference on Neural Information Processing Systems (NeurIPS), 2024.",
     "year": 2024,
     "image": "images/papers/neurips24.jpg",
-    "selected": true,
+    "selected": false,
     "links": [
       {
         "label": "Paper",
